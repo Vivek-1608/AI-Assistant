@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# 🤖 AI Interview Assistant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered interview assistant built with **React**, **Redux**, and **Render Deployment**.  
+It allows candidates to upload resumes, take automated AI interviews, and provides interviewers with a dashboard to view and manage candidate performance.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
+- 📝 **Resume Upload** – Candidates can upload their profile/resume to begin.
+- 💬 **AI Chat Interview** – Automated Q&A chat session for candidates.
+- 📊 **Scoring & Summary** – Automatic evaluation of candidate answers with a summary.
+- 👤 **Interviewer Dashboard** – View candidate details, scores, and summaries.
+- 🔍 **View Details** – Inspect candidate responses in detail.
+- ❌ **Delete Candidates** – Remove candidates from the dashboard.
+- 💾 **Persistent State** – State is stored using Redux Persist (survives refresh).
+- 🌐 **Deployed on Render** – Live frontend hosted on Render.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
+- **Frontend:** React, Redux Toolkit, Redux Persist  
+- **UI:** Ant Design + Custom Styling  
+- **Deployment:** Render 
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📂 Project Structure  
+AI-Assistant/  
+│── src/   
+│ ├── components/  
+│ │ ├── Interviewee/ # Resume Upload + Chat  
+│ │ ├── Interviewer/ # Dashboard, View Details  
+│ │ └── Shared/ # Navbar, Common UI  
+│ ├── redux/ # Redux slices and store  
+│ ├── App.js # Main app with Interviewee/Interviewer tabs  
+│ └── index.js # Entry point  
+│── public/  
+│── package.json  
+│── README.md  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ⚡ Getting Started  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the Repository  
+git clone https://github.com/Vivek-1608/AI-Assistant.git  
+cd AI-Assistant  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install Dependencies  
+npm install  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. Run Locally  
+npm start  
+The app will be available at http://localhost:3000  
 
-### `npm run eject`
+5. Build for Production  
+npm run build  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+🌍 Deployment  
+The app is deployed on Render.  
+👉 Live Link: https://ai-assistant4.onrender.com/  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+📌 Future Improvements  
+AI-based question generation  
+Advanced analytics for interviewers  
+Authentication (separate interviewer & candidate login)  
+Backend integration for storing results in a database  
